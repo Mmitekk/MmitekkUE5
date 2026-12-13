@@ -309,7 +309,7 @@
     /* ---------- socials ---------- */
     .social-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
       gap: 1rem;
     }
     .social {
@@ -477,6 +477,7 @@
       <nav>
         <a href="#projects" data-i18n="nav.projects">Проекты</a>
         <a href="#contacts" data-i18n="nav.contacts">Контакты</a>
+        <a href="https://mmitekk.github.io/KingdomOfIsrion" target="_blank" rel="noopener">KingdomOfIsrion ↗</a>
       </nav>
       <div class="controls">
         <div class="lang-switch" role="group" aria-label="Language">
@@ -713,7 +714,7 @@
       <div class="container">
         <div class="section-head">
           <h2 data-i18n="socials.title">Контакты</h2>
-          <span class="mono">03</span>
+          <span class="mono">04</span>
         </div>
         <div class="social-grid">
           <a class="social reveal" href="https://www.youtube.com/@DmitryNazarovMmitekk" target="_blank" rel="noopener">
@@ -737,6 +738,13 @@
             </span>
             <span class="role" data-i18n="social.tg">Связь и новости</span>
           </a>
+          <a class="social reveal" style="--d:.18s" href="https://mmitekk.github.io/KingdomOfIsrion" target="_blank" rel="noopener">
+            <span class="top">
+              <span class="sname">KingdomOfIsrion</span>
+              <span class="arrow mono">↗</span>
+            </span>
+            <span class="role" data-i18n="social.isr">Прогресс разработки (UE 5.9)</span>
+          </a>
         </div>
       </div>
     </section>
@@ -746,6 +754,7 @@
     <div class="container footer-in mono">
       <span>© 2026 MMITEKK</span>
       <a href="https://github.com/Mmitekk" target="_blank" rel="noopener">GitHub ↗</a>
+      <a href="https://mmitekk.github.io/KingdomOfIsrion" target="_blank" rel="noopener">KingdomOfIsrion ↗</a>
       <span data-i18n="footer.note">Собрано для GitHub Pages</span>
     </div>
   </footer>
@@ -799,6 +808,7 @@
         'social.yt': 'Видео и туториалы по UE5',
         'social.boosty': 'Поддержать автора',
         'social.tg': 'Связь и новости',
+        'social.isr': 'Прогресс разработки (UE 5.9)',
         'footer.note': 'Собрано для GitHub Pages',
         'modal.open': 'Открыть репозиторий'
       },
@@ -833,6 +843,7 @@
         'social.yt': 'UE5 videos & tutorials',
         'social.boosty': 'Support the author',
         'social.tg': 'Contact & news',
+        'social.isr': 'Dev progress (UE 5.9)',
         'footer.note': 'Built for GitHub Pages',
         'modal.open': 'Open repository'
       }
